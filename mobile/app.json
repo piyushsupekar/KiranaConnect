@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "KiranaConnect",
+    "slug": "kiranaconnect",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "kiranaconnect",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kiranaconnect.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KiranaConnect uses your location to find nearby stores.",
+        "NSCameraUsageDescription": "KiranaConnect uses your camera for store and QR photos.",
+        "NSPhotoLibraryUsageDescription": "KiranaConnect uses your gallery for store and QR photos.",
+        "NSSpeechRecognitionUsageDescription": "KiranaConnect uses speech input to help create order lists."
+      }
+    },
+    "android": {
+      "package": "com.kiranaconnect.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      "expo-location",
+      "expo-notifications",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-eas-project-id"
+      }
+    }
+  }
+}

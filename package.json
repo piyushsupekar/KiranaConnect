@@ -1,0 +1,17 @@
+{
+  "name": "kiranaconnect",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Full-stack hyperlocal kirana store ordering app for India.",
+  "workspaces": [
+    "mobile",
+    "backend"
+  ],
+  "scripts": {
+    "mobile": "npm --workspace mobile start",
+    "android": "npm --workspace mobile run android",
+    "ios": "npm --workspace mobile run ios",
+    "backend": "npm --workspace backend run dev",
+    "lint": "npm --workspace mobile run lint && npm --workspace backend run lint"
+  }
+}
